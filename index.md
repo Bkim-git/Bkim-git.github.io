@@ -46,7 +46,7 @@ title: "Home"
 
 <p class="pub-year">2026</p>
 
-- [S16] Joeng, W.<sup>†</sup>, **Kim, B.<sup>†</sup>**, Baek, S., Park, Y.S., & Seo, I.W. (2026) Seepage Flow Responses to Backward Erosion Piping Characterized by Tracer Tests: A Proof-of-Concept Study, in press, *Journal of Geotechnical and Geoenvironmental Engineering*.
+- [S16] Joeng, W.<sup>†</sup>, **Kim, B.<sup>†</sup>**, Baek, S., Park, Y.S., & Seo, I.W. (in press) Seepage Flow Responses to Backward Erosion Piping Characterized by Tracer Tests: A Proof-of-Concept Study, in press, *Journal of Geotechnical and Geoenvironmental Engineering*.
 - [S15] Park, Y.<sup>†</sup>, **Kim, B.<sup>†</sup>**, Seo, I.W., Baek, S, & Cho, S.-K.<sup>&#42;</sup> (2026) Weathering alters the settling dynamics of polyethylene microplastics: Integrating morphology-dependent drag coefficient with numerical simulations, *Environmental Pollution*, 409, 128995 [[Link]](https://doi.org/10.1016/j.envpol.2026.128995)
 - [S14] Baek, S., Park, Y.S.<sup>&#42;</sup>, Jeong, H., & **Kim, B.** (2026) Phase-resolved settling velocity change of inertial particles in surface gravity waves, *Journal of Fluid Mechanics*, . [[Link]](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/phaseresolved-settling-velocity-change-of-inertial-particles-in-surface-gravity-waves/61922705799E513FDF906C8DDF2897DA?utm_campaign=shareaholic&utm_medium=copy_link&utm_source=bookmark)
 - [S13] **Kim, B.**, Park, Y.S.<sup>&#42;</sup>, Noh, H., Baek, S., & Hur, J. (2026) Nonlinear Kinematic Depth Inversion coupled with Spectral Wave Model, *Journal of Geophysical Research: Oceans*, 131(8), e2025JC023876. [[Link]](https://doi.org/10.1029/2025JC023876)
