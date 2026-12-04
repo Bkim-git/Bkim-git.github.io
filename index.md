@@ -65,7 +65,7 @@ title: "Home"
 
 <p class="pub-year">2023</p>
 
-- [S06] **Kim, B.**, Noh, H., Park, Y.S.<sup>&#42;</sup>, & Lee, M (2023) Non-Spectral Linear Depth Inversion using Drone-Acqruied Wave Field Video. *Applied Ocean Research*, 138, 103625. [[Link]](https://www.sciencedirect.com/science/article/pii/S0141118723001669?dgcid=coauthor)
+- [S06] **Kim, B.**, Noh, H., Park, Y.S.<sup>&#42;</sup>, & Lee, M (2023) Non-Spectral Linear Depth Inversion using Drone-Acqruied Wave Field Imagery. *Applied Ocean Research*, 138, 103625. [[Link]](https://www.sciencedirect.com/science/article/pii/S0141118723001669?dgcid=coauthor)
 - [S05] **Kim, B.**, Seo, I. W.<sup>&#42;</sup>, Kwon, S., & Baek, D. (2023) Estimating Net Retention Time of Solute in Storage Zones of a Stream. *Water Resources Research*. 59, e2022WR032243. [[Link]](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2022WR032243)
 - [S04] **Kim, B.**, Kwon, S., & Seo, I. W.<sup>&#42;</sup> (2023) An Explicit Solution for Characterizing Non-Fickian Solute Transport in Streams. *Water*, 15(9). [[Link]](https://www.mdpi.com/2073-4441/15/9/1702)
 
