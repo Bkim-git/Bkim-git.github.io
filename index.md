@@ -38,7 +38,7 @@ title: "Home"
 
 <p class="pub-year">Under review</p>
 
-- [S21] **Kim, B.** & Kwon S.<sup>&#42;</sup> (submitted) Mixing and sloshing in an open cup under a spill constraint, *Physics of Fluid*
+- [S21] **Kim, B.** & Kwon S.<sup>&#42;</sup> (under review) Mixing and sloshing in an open cup under a spill constraint, *Physics of Fluid*
 - [S20] Noh, H., Park, Y.S., Chun, S.Y.; **Kim, B.**, Baek, S., Hur J., & Kwon, Y. (under review) SWASSZ: A Framework for Stereo Wave Analysis in the Surf–Swash Zone Using Multiple Unsynchronised Cameras, *Coastal Engineering*
 - [S19] Park, Y.S., & **Kim, B.<sup>&#42;</sup>** (under review) Finite-Window Discriminability of Water-Wave Dispersion Relations Using Video Imagery, *Applied Ocean Research*
 - [S18] **Kim, B.**, Lee, M.<sup>&#42;</sup>, & Park, Y.S. (under review) Continuously Updated Intertidal Topography through Satellite-Derived Waterline Assimilation, *Applied Ocean Research*
